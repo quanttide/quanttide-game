@@ -61,3 +61,6 @@
 [submodule "docs/essay"]
 	path = docs/essay
 	url = https://github.com/quanttide/quanttide-essay-of-game-development.git
+[submodule "examples/quanttide-game-lab"]
+	path = examples/quanttide-game-lab
+	url = https://github.com/quanttide/quanttide-game-lab.git

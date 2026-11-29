@@ -42,6 +42,12 @@
 | `apps/qtgame-war` | 量潮战旗游戏 (git submodule → qtgame-war) |
 | `apps/qtgame-love` | 量潮恋爱游戏 (git submodule → qtgame-love) |
 
+### 实验室
+
+| 路径 | 说明 |
+|------|------|
+| `examples/quanttide-game-lab` | 实验原型：虚拟玩家智能体等游戏实验入口 (git submodule → quanttide-game-lab) |
+
 ## 许可
 
 [CC BY 4.0](LICENSE)
