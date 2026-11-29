@@ -8,6 +8,7 @@
 
 ## [Unreleased]
 
+- `data/journal` 首收四篇日志（自创始人主体仓 `quanttide-journal-of-founder` 的 `game/` 迁入）：豫东战棋两篇入 `qtgame-war/`、研发反馈与奇迹暖暖构想两篇按未分类入 `default/`；子模块指针更新
 - 补全资产仓：新增 `data/archive`、`data/history`、`data/brochure`、`data/roadmap`、`data/insight` 与 `docs/bylaw`、`docs/specification`、`docs/handbook`、`docs/tutorial`、`docs/essay`，均对应 quanttide-{资产}-of-game-development，仓库初始化、内容待补充；data/ 十一类与 docs/ 六类资产齐备，README 改为数据/文档/应用三表
 - 新增子模块：`data/context` → quanttide-context-of-game-development（游戏研发记忆）、`data/journal` → quanttide-journal-of-game-development（游戏研发日志），仓库初始化，内容待补充
 - 新增子模块：`data/report` → quanttide-report-of-game-development（游戏研发报告），仓库初始化，内容待补充
