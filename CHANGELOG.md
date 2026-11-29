@@ -8,6 +8,7 @@
 
 ## [Unreleased]
 
+- 新增子模块：`apps/qtcloud-game` → qtcloud-game（量潮游戏云，游戏研发与运营的管理平台），仓库初始化；双挂 categories/quanttide-platform 的 `apps/`
 - 新增子模块：`examples/quanttide-game-lab` → quanttide-game-lab（量潮游戏研发实验室，虚拟玩家智能体等游戏实验入口），README 补实验室表
 - `data/archive` 首收 32 份归档（自创始人归档站 `quanttide-archive-of-founder` 迁入）：按资产类型重排为 journal/profile/insight/intention/roadmap/report/brochure/bylaw/specification/handbook/essay/platform 十二类，二级按 qtgame-war/qtgame-tycoon/game 分；正文不变，子模块指针更新
 - `data/journal` 首收四篇日志（自创始人主体仓 `quanttide-journal-of-founder` 的 `game/` 迁入）：豫东战棋两篇入 `qtgame-war/`、研发反馈与奇迹暖暖构想两篇按未分类入 `default/`；子模块指针更新

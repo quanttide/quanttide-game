@@ -38,6 +38,7 @@
 | 路径 | 说明 |
 |------|------|
 | `apps/qtgame` | 业务入口：量潮游戏业务站 (git submodule → qtgame) |
+| `apps/qtcloud-game` | 量潮游戏云：游戏研发与运营的管理平台 (git submodule → qtcloud-game，双挂 categories/quanttide-platform) |
 | `apps/qtgame-tycoon` | 量潮模拟经营游戏 (git submodule → qtgame-tycoon) |
 | `apps/qtgame-war` | 量潮战旗游戏 (git submodule → qtgame-war) |
 | `apps/qtgame-love` | 量潮恋爱游戏 (git submodule → qtgame-love) |

@@ -64,3 +64,6 @@
 [submodule "examples/quanttide-game-lab"]
 	path = examples/quanttide-game-lab
 	url = https://github.com/quanttide/quanttide-game-lab.git
+[submodule "apps/qtcloud-game"]
+	path = apps/qtcloud-game
+	url = https://github.com/quanttide/qtcloud-game.git
