@@ -8,6 +8,7 @@
 
 ## [Unreleased]
 
+- 新增子模块：`data/report` → quanttide-report-of-game-development（游戏研发报告），仓库初始化，内容待补充
 - `data/intention` 首收两组意图：`qtgame-love/`（恋爱游戏，自创始人主体仓 `quanttide-intention-of-founder` 迁入）与 `qtgame-war/`（豫东战役战棋作战指令，自 `quanttide-roadmap-of-founder` 迁入）；子模块指针更新
 - 新增子模块：`data/intention` → quanttide-intention-of-game-development（游戏研发意图），仓库初始化，内容待补充
 - 新增子模块：`docs/gallery` → quanttide-gallery-of-game-development（游戏研发案例集），首收发布站 `publish/taptap.md`——TapTap H5 小游戏上线完整工作流
