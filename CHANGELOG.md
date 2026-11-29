@@ -8,6 +8,7 @@
 
 ## [Unreleased]
 
+- `data/library` 新增 `default/` 虚拟玩家智能体参考：与实验室主线同思路的 GitHub 开源项目查证——档案驱动试玩智能体 8、数字玩家 3、同题不同路 1、反方向对照 3，均核对星数/许可/推送与 README 原文；子模块指针更新
 - bump `apps/qtcloud-game`：功能规划分拆——lite 只留结果侧（项目档案、看板显示、落地 1），过程侧迁 `src/studio/doc/index.md`
 - bump `apps/qtcloud-game`：初始化 `src/provider`（Go 服务端骨架，`/health` + Dockerfile）与 `src/cli`（Rust 客户端，`--server`/`--json` + `health` 探活）
 - bump `apps/qtcloud-game`：初始化 `src/studio`（Flutter 工作台全平台骨架）与 `src/site`（Vite + React 对外展示站），附 `deploy-studio.yml` / `deploy-site.yml`（`studio/*`、`site/*` tag → OSS + CDN）
