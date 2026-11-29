@@ -8,6 +8,7 @@
 
 ## [Unreleased]
 
+- bump `apps/qtcloud-game`：初始化 `src/provider`（Go 服务端骨架，`/health` + Dockerfile）与 `src/cli`（Rust 客户端，`--server`/`--json` + `health` 探活）
 - bump `apps/qtcloud-game`：初始化 `src/studio`（Flutter 工作台全平台骨架）与 `src/site`（Vite + React 对外展示站），附 `deploy-studio.yml` / `deploy-site.yml`（`studio/*`、`site/*` tag → OSS + CDN）
 - bump `apps/qtcloud-game`：初始化 `src/lite` 只读展示站（qtclass 惯例，Vite + React + TS），附 `deploy-lite.yml`（`lite/*` tag → OSS + CDN）
 - 新增子模块：`apps/qtcloud-game` → qtcloud-game（量潮游戏云，游戏研发与运营的管理平台），仓库初始化；双挂 categories/quanttide-platform 的 `apps/`
