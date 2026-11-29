@@ -8,6 +8,7 @@
 
 ## [Unreleased]
 
+- bump `apps/qtcloud-game`：初始化 `src/lite` 只读展示站（qtclass 惯例，Vite + React + TS），附 `deploy-lite.yml`（`lite/*` tag → OSS + CDN）
 - 新增子模块：`apps/qtcloud-game` → qtcloud-game（量潮游戏云，游戏研发与运营的管理平台），仓库初始化；双挂 categories/quanttide-platform 的 `apps/`
 - 新增子模块：`examples/quanttide-game-lab` → quanttide-game-lab（量潮游戏研发实验室，虚拟玩家智能体等游戏实验入口），README 补实验室表
 - `data/archive` 首收 32 份归档（自创始人归档站 `quanttide-archive-of-founder` 迁入）：按资产类型重排为 journal/profile/insight/intention/roadmap/report/brochure/bylaw/specification/handbook/essay/platform 十二类，二级按 qtgame-war/qtgame-tycoon/game 分；正文不变，子模块指针更新
