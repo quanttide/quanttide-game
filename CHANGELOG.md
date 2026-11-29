@@ -8,6 +8,7 @@
 
 ## [Unreleased]
 
+- bump `apps/qtcloud-game`：功能规划分拆——lite 只留结果侧（项目档案、看板显示、落地 1），过程侧迁 `src/studio/doc/index.md`
 - bump `apps/qtcloud-game`：初始化 `src/provider`（Go 服务端骨架，`/health` + Dockerfile）与 `src/cli`（Rust 客户端，`--server`/`--json` + `health` 探活）
 - bump `apps/qtcloud-game`：初始化 `src/studio`（Flutter 工作台全平台骨架）与 `src/site`（Vite + React 对外展示站），附 `deploy-studio.yml` / `deploy-site.yml`（`studio/*`、`site/*` tag → OSS + CDN）
 - bump `apps/qtcloud-game`：初始化 `src/lite` 只读展示站（qtclass 惯例，Vite + React + TS），附 `deploy-lite.yml`（`lite/*` tag → OSS + CDN）
