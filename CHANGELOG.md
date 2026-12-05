@@ -8,6 +8,7 @@
 
 ## [Unreleased]
 
+- 新增子模块：`apps/qtgame-merge` → qtgame-merge（量潮 2048，单文件 `src/index.html` 零依赖、无构建步骤），仓库初始化并发布到 merge.game.quanttide.com；README 应用表加行
 - bump `apps/qtgame-war`：拆除常驻教学层，只留首回合一条提示（与 quanttide-war 域同步）；bump `data/context`：qtgame-war 草稿 index.html 已合入正本后删除，仅留日志
 - bump `examples/quanttide-game-lab`：移除 tycoon/war 的实现、fixtures 与数据，`fixtures/` 迁 `tests/fixtures/`，报告跑批与文档收敛到 love 单游戏
 - `data/library` 新增 `playtester/` 虚拟玩家智能体参考：与实验室主线同思路的 GitHub 开源项目查证——档案驱动试玩智能体 8、数字玩家 3、同题不同路 1、反方向对照 3，均核对星数/许可/推送与 README 原文；另附四个入选项目（playtest-lab、synthetic-playtest、ai-game-playtester、game-test-agent）的精读拆解；子模块指针更新
