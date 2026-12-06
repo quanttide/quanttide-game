@@ -8,6 +8,8 @@
 
 ## [Unreleased]
 
+- bump `apps/qtgame-tycoon`：`scripts/zero-ad.mjs`（`npm run check:zero-ad`）把「不逼人看」的动态验法做成可复跑；段一零广告累计 ¥1682 / 目标 ¥600，过关
+- bump `data/intention`：硬约束的动态验法指向该脚本
 - bump `data/intention`：收录 `qtgame-tycoon/` 意图——教学命题、信息有代价、广告与「用时间换信息」同源，附 `V-20261206` 定下的五条结论与三档判断
 - `apps/qtgame-tycoon` `v0.1.2`：TapTap 提审 `V-20261206`（激励独占腿、一次 +2 趟、按钮当场算账、预加载），防沉迷资质提交审核；官网打 tag 走新流水线上线
 - bump `data/profile`：档案记 `V-20261206` 状态与防沉迷取值
