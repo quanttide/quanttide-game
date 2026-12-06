@@ -8,6 +8,7 @@
 
 ## [Unreleased]
 
+- bump `apps/qtcloud-game`：site / lite `0.1.0-alpha.2` —— 以游戏为主角、文字让位给图；官网与 Lite 已上线 `game.cloud.quanttide.com`、`lite.game.cloud.quanttide.com`
 - bump `apps/qtcloud-game`：`src/site` 落成官网三节图与 `scripts/gen-versions.mjs`（版本从各组件仓内文件读），`src/lite` 落成只读看板（两个项目、清点 17 项 5 组、八步状态），两站按 qtcloud-product 惯例重做
 - 新增子模块：`apps/qtgame-merge` → qtgame-merge（量潮 2048，单文件 `src/index.html` 零依赖、无构建步骤），仓库初始化并发布到 merge.game.quanttide.com；README 应用表加行
 - bump `apps/qtgame-war`：拆除常驻教学层，只留首回合一条提示（与 quanttide-war 域同步）；bump `data/context`：qtgame-war 草稿 index.html 已合入正本后删除，仅留日志
