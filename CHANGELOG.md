@@ -8,6 +8,8 @@
 
 ## [Unreleased]
 
+- `apps/qtgame-tycoon` `v0.1.2`：TapTap 提审 `V-20261206`（激励独占腿、一次 +2 趟、按钮当场算账、预加载），防沉迷资质提交审核；官网打 tag 走新流水线上线
+- bump `data/profile`：档案记 `V-20261206` 状态与防沉迷取值
 - bump `apps/qtgame-tycoon`：上架素材入库 `docs/intro/`，`scripts/intro.mjs` 负责截图、录屏与规格核对，CI 的 TapTap job 一并核对并留存素材
 - `data/profile/qtgame-tycoon/taptap.md` 删掉「素材」整节：素材文件与重做方法归应用仓，平台规格红线归图书馆，档案只保留发版时序（先定稿再录）
 - bump `apps/qtgame-tycoon`：CI 触发从 `push main` 改为打 tag `v*`，官网与 TapTap 同流水线两个 job
