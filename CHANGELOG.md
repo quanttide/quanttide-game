@@ -8,6 +8,8 @@
 
 ## [Unreleased]
 
+- bump `data/profile`：幂等键改由 tag 派生、发版时序补 tag 与零广告核对、`V-20261206` 记已上线
+- bump `data/library/taptap`：幂等键不得按日期写死（同日第二版会被当成重试）
 - bump `apps/qtgame-tycoon`：`scripts/zero-ad.mjs`（`npm run check:zero-ad`）把「不逼人看」的动态验法做成可复跑；段一零广告累计 ¥1682 / 目标 ¥600，过关
 - bump `data/intention`：硬约束的动态验法指向该脚本
 - bump `data/intention`：收录 `qtgame-tycoon/` 意图——教学命题、信息有代价、广告与「用时间换信息」同源，附 `V-20261206` 定下的五条结论与三档判断
