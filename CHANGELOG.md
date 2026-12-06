@@ -8,6 +8,7 @@
 
 ## [Unreleased]
 
+- bump `apps/qtgame-tycoon`：广告入口改造——腿只从激励来（转发只补 ¥60），一次激励 +2 趟，按钮副标当场算账，进打听步预加载
 - bump `apps/qtcloud-game`：site / lite `0.1.0-alpha.3` —— 划清宣传站（八步、替你做三件事、已上线作品）与信息站（只有游戏结果），组件版本与内部进度不上对外站
 - bump `apps/qtcloud-game`：site / lite `0.1.0-alpha.2` —— 以游戏为主角、文字让位给图；官网与 Lite 已上线 `game.cloud.quanttide.com`、`lite.game.cloud.quanttide.com`
 - bump `apps/qtcloud-game`：`src/site` 落成官网三节图与 `scripts/gen-versions.mjs`（版本从各组件仓内文件读），`src/lite` 落成只读看板（两个项目、清点 17 项 5 组、八步状态），两站按 qtcloud-product 惯例重做
