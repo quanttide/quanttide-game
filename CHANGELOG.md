@@ -8,6 +8,8 @@
 
 ## [Unreleased]
 
+- bump `apps/qtgame-tycoon`：上架素材入库 `docs/intro/`，`scripts/intro.mjs` 负责截图、录屏与规格核对，CI 的 TapTap job 一并核对并留存素材
+- `data/profile/qtgame-tycoon/taptap.md` 删掉「素材」整节：素材文件与重做方法归应用仓，平台规格红线归图书馆，档案只保留发版时序（先定稿再录）
 - bump `apps/qtgame-tycoon`：CI 触发从 `push main` 改为打 tag `v*`，官网与 TapTap 同流水线两个 job
 - bump `apps/qtgame-tycoon`：广告入口改造——腿只从激励来（转发只补 ¥60），一次激励 +2 趟，按钮副标当场算账，进打听步预加载
 - bump `apps/qtcloud-game`：site / lite `0.1.0-alpha.3` —— 划清宣传站（八步、替你做三件事、已上线作品）与信息站（只有游戏结果），组件版本与内部进度不上对外站
