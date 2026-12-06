@@ -8,6 +8,7 @@
 
 ## [Unreleased]
 
+- bump `data/intention`：收录 `qtgame-tycoon/` 意图——教学命题、信息有代价、广告与「用时间换信息」同源，附 `V-20261206` 定下的五条结论与三档判断
 - `apps/qtgame-tycoon` `v0.1.2`：TapTap 提审 `V-20261206`（激励独占腿、一次 +2 趟、按钮当场算账、预加载），防沉迷资质提交审核；官网打 tag 走新流水线上线
 - bump `data/profile`：档案记 `V-20261206` 状态与防沉迷取值
 - bump `apps/qtgame-tycoon`：上架素材入库 `docs/intro/`，`scripts/intro.mjs` 负责截图、录屏与规格核对，CI 的 TapTap job 一并核对并留存素材
