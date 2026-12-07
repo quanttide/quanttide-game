@@ -8,6 +8,8 @@
 
 ## [Unreleased]
 
+- `apps/qtgame-onet` **v0.1.0**（tag `v0.1.0`，打 tag 出站）：首版上线 onet.game.quanttide.com；TapTap 提审 `V-20261208`（App `1140579`，H5 包 + 四图两宣传图 + 实机录屏），资质三件（AI 声明、适龄 12、不处理个人信息）已提；发布改由 tag 触发
+- bump `data/profile`：首收 `qtgame-onet/taptap.md`（应用标识、商店文案、素材要点、资质与审核单、包体与分发、更新发版）
 - 新增子模块：`apps/qtgame-onet` → qtgame-onet（量潮连连看，单文件 `src/index.html` 零依赖、无构建步骤），仓库初始化；README 应用表加行
 
 - bump `data/profile`：幂等键改由 tag 派生、发版时序补 tag 与零广告核对、`V-20261206` 记已上线
