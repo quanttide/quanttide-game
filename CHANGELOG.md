@@ -8,6 +8,8 @@
 
 ## [Unreleased]
 
+- 新增子模块：`apps/qtgame-onet` → qtgame-onet（量潮连连看，单文件 `src/index.html` 零依赖、无构建步骤），仓库初始化；README 应用表加行
+
 - bump `data/profile`：幂等键改由 tag 派生、发版时序补 tag 与零广告核对、`V-20261206` 记已上线
 - bump `data/library/taptap`：幂等键不得按日期写死（同日第二版会被当成重试）
 - bump `apps/qtgame-tycoon`：`scripts/zero-ad.mjs`（`npm run check:zero-ad`）把「不逼人看」的动态验法做成可复跑；段一零广告累计 ¥1682 / 目标 ¥600，过关

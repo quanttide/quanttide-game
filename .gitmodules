@@ -70,3 +70,6 @@
 [submodule "apps/qtgame-merge"]
 	path = apps/qtgame-merge
 	url = https://github.com/quanttide/qtgame-merge.git
+[submodule "apps/qtgame-onet"]
+	path = apps/qtgame-onet
+	url = https://github.com/quanttide/qtgame-onet.git

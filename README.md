@@ -43,6 +43,7 @@
 | `apps/qtgame-war` | 量潮战旗游戏 (git submodule → qtgame-war) |
 | `apps/qtgame-love` | 量潮恋爱游戏 (git submodule → qtgame-love) |
 | `apps/qtgame-merge` | 量潮 2048：单文件合成小游戏，merge.game.quanttide.com (git submodule → qtgame-merge) |
+| `apps/qtgame-onet` | 量潮连连看：单文件连连看小游戏，onet.game.quanttide.com (git submodule → qtgame-onet) |
 
 ### 实验室
 
