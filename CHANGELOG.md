@@ -8,6 +8,7 @@
 
 ## [Unreleased]
 
+- `data/library` 新增 `ohmygame/` 开源项目调研：WhiteTowerAI/ohmygame（用 AI 做游戏的开源工作室，5854★ · Apache-2.0 · 查证 2026-12-08）——制作链路、`game_use` 试玩环节与 lab 的对照、选型用途；子模块指针更新
 - 新增子模块：`apps/qtgame-2048` → qtgame-2048（量潮 2048，分离自 qtgame-merge），站点迁至 2048.game.quanttide.com；README 应用表加行，qtgame-merge 行改合集仓口径
 - `apps/qtgame-onet` **v0.1.0**（tag `v0.1.0`，打 tag 出站）：首版上线 onet.game.quanttide.com；TapTap 提审 `V-20261208`（App `1140579`，H5 包 + 四图两宣传图 + 实机录屏），资质三件（AI 声明、适龄 12、不处理个人信息）已提；发布改由 tag 触发
 - bump `data/profile`：首收 `qtgame-onet/taptap.md`（应用标识、商店文案、素材要点、资质与审核单、包体与分发、更新发版）
