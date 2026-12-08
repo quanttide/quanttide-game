@@ -73,3 +73,6 @@
 [submodule "apps/qtgame-onet"]
 	path = apps/qtgame-onet
 	url = https://github.com/quanttide/qtgame-onet.git
+[submodule "apps/qtgame-2048"]
+	path = apps/qtgame-2048
+	url = https://github.com/quanttide/qtgame-2048.git
