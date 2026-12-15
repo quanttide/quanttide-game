@@ -8,6 +8,7 @@
 
 ## [Unreleased]
 
+- bump `apps/qtgame-spider`：新增 `docs/publish.md` 上线清单（OSS 桶、CDN 域名与功能配置、DNS、通配符证书与续期绑定、tag 发布、验收），命令照 onet 实配查证
 - `apps/qtgame-2048`、`apps/qtgame-tycoon`、`apps/qtgame-war` 从 `categories/quanttide-platform` 卸下（不是平台，不双挂），README 相应去掉双挂说明
 - 新增子模块 `apps/qtgame-spider` → qtgame-spider（量潮蜘蛛纸牌，单文件可玩版，spider.game.quanttide.com）；README 应用表加行
 - 统一代码仓许可：qtgame、qtgame-tycoon、qtgame-war、qtgame-love、qtgame-merge、qtgame-2048、qtgame-onet 各仓补 Apache License 2.0（Copyright 2026 QuantTide），子模块指针更新
