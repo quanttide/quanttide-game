@@ -8,6 +8,9 @@
 
 ## [Unreleased]
 
+- bump `apps/qtgame-spider`：TapTap 上架准备——`scripts/pack-taptap.mjs` 打 H5 包（zip 根下唯一游戏文件夹），`scripts/intro.mjs` 出图标、横竖宣传图、四张实机截图与 18.9 秒录屏，素材入库 `docs/intro/`，`npm run intro:check` 核规格
+- bump `data/profile`：首收 `qtgame-spider/taptap.md`（文案草稿、素材要点、资质取值、包体与分发、更新发版；应用未创建、商店名待定）
+
 - bump `apps/qtgame-spider`：新增 `docs/publish.md` 上线清单（OSS 桶、CDN 域名与功能配置、DNS、通配符证书与续期绑定、tag 发布、验收），命令照 onet 实配查证
 - `apps/qtgame-2048`、`apps/qtgame-tycoon`、`apps/qtgame-war` 从 `categories/quanttide-platform` 卸下（不是平台，不双挂），README 相应去掉双挂说明
 - 新增子模块 `apps/qtgame-spider` → qtgame-spider（量潮蜘蛛纸牌，单文件可玩版，spider.game.quanttide.com）；README 应用表加行
