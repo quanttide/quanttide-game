@@ -8,6 +8,9 @@
 
 ## [Unreleased]
 
+- bump `apps/qtgame-spider`：首版 TapTap 提审 `V-20261215`（App `1167518`，H5 小游戏通道，分发置「正式上线」）；宣传图标题改金底描边排版，机审 preaudit 由 rejected 转 passed
+- bump `data/profile`：`qtgame-spider/taptap.md` 回写首版提审实况——App ID、素材 assetId/videoId、资质审核单（AI 与适龄 8 已过、隐私审核中）、包体 id 与幂等键
+
 - bump `apps/qtgame-spider`：TapTap 上架准备——`scripts/pack-taptap.mjs` 打 H5 包（zip 根下唯一游戏文件夹），`scripts/intro.mjs` 出图标、横竖宣传图、四张实机截图与 18.9 秒录屏，素材入库 `docs/intro/`，`npm run intro:check` 核规格
 - bump `data/profile`：首收 `qtgame-spider/taptap.md`（文案草稿、素材要点、资质取值、包体与分发、更新发版；应用未创建、商店名待定）
 
