@@ -43,7 +43,7 @@
 | `apps/qtgame-war` | 量潮战旗游戏 (git submodule → qtgame-war) |
 | `apps/qtgame-love` | 量潮恋爱游戏 (git submodule → qtgame-love) |
 | `apps/qtgame-merge` | 合并类游戏合集仓（2048 已分离独立） (git submodule → qtgame-merge) |
-| `apps/qtgame-2048` | 量潮 2048：单文件合成小游戏，2048.game.quanttide.com (git submodule → qtgame-2048，双挂 categories/quanttide-platform) |
+| `apps/qtgame-2048` | 量潮 2048：单文件合成小游戏，2048.game.quanttide.com (git submodule → qtgame-2048) |
 | `apps/qtgame-onet` | 量潮连连看：单文件连连看小游戏，onet.game.quanttide.com (git submodule → qtgame-onet) |
 | `apps/qtgame-spider` | 量潮蜘蛛纸牌：单文件蜘蛛纸牌小游戏，spider.game.quanttide.com (git submodule → qtgame-spider) |
 
