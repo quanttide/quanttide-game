@@ -8,6 +8,7 @@
 
 ## [Unreleased]
 
+- 新增子模块 `apps/qtgame-spider` → qtgame-spider（量潮蜘蛛纸牌，单文件可玩版，spider.game.quanttide.com）；README 应用表加行
 - 统一代码仓许可：qtgame、qtgame-tycoon、qtgame-war、qtgame-love、qtgame-merge、qtgame-2048、qtgame-onet 各仓补 Apache License 2.0（Copyright 2026 QuantTide），子模块指针更新
 - `data/library` 新增 `ohmygame/` 开源项目调研：WhiteTowerAI/ohmygame（用 AI 做游戏的开源工作室，5854★ · Apache-2.0 · 查证 2026-12-08）——制作链路、`game_use` 试玩环节与 lab 的对照、选型用途；子模块指针更新
 - 新增子模块：`apps/qtgame-2048` → qtgame-2048（量潮 2048，分离自 qtgame-merge），站点迁至 2048.game.quanttide.com；README 应用表加行，qtgame-merge 行改合集仓口径
