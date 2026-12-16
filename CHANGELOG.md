@@ -8,6 +8,7 @@
 
 ## [Unreleased]
 
+- `apps/qtgame-2048`、`apps/qtgame-merge` 站点下线：2048.game.quanttide.com 与 merge.game.quanttide.com 从 CDN 删除、DNS 清掉、桶 qtgame-merge-site 删掉，`deploy-site.yml` 移除
 - bump `apps/qtgame-spider`：发牌动画——开局与每轮发牌的新牌从牌堆位飞进牌列、按列错开落地；发牌后存档挪到收摞之后，刷新不再退回收摞前
 
 - bump `apps/qtgame-spider`：首版 TapTap 提审 `V-20261215`（App `1167518`，H5 小游戏通道，分发置「正式上线」）；宣传图标题改金底描边排版，机审 preaudit 由 rejected 转 passed
