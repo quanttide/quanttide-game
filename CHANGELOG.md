@@ -8,6 +8,9 @@
 
 ## [Unreleased]
 
+- bump `apps/qtgame-spider`：站点下线——spider.game.quanttide.com 停用，OSS 桶 `qtgame-spider-site`、CDN 域名与 DNS 记录全部删除；`deploy-site.yml`、`manifests/terraform/`、`docs/publish.md` 一并移除；TapTap 商店资料清掉失效的官网链接，新版本 `V-20261216` 已提审
+- bump `apps/qtgame-2048`：README 去掉失效的站点链接
+
 - bump `apps/qtgame-2048`：TapTap 上架准备——`scripts/pack-taptap.mjs` 打 H5 包（zip 根下唯一游戏文件夹），`scripts/intro.mjs` 出图标、横竖宣传图、四张实机截图与 16.8 秒录屏，素材入库 `docs/intro/`，`npm run intro:check` 核规格；截图与录屏由脚本内的 expectimax 自动玩家驱动，不注入局面
 - bump `data/profile`：`qtgame-2048/taptap.md` 回写首版上架实况——App ID `1169533`、素材 assetId/videoId、资质审核单（AI 与适龄 8 审核中、隐私审核中）、包体 id 与幂等键；提审被平台发布额度挡住，版本停在「未发布」
 
